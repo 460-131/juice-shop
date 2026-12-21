@@ -34,7 +34,7 @@ jobs:
           node-version: ${{ env.NODE_DEFAULT_VERSION }}
       - name: "Install application minimalistically"
         run: |
-          npm install --global npm@${{ env.NPM_VERSION }}
+          npm ci --ignore-scripts --global npm@${{ env.NPM_VERSION }}
           npm ci --ignore-scripts
           cd frontend
           npm ci --ignore-scripts
